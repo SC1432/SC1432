@@ -15,7 +15,7 @@
 <h2>Contact Me</h2>
 📧 <a href = "mailto:samuelchatswood@gmail.com">samuelchatswood@gmail.com</a>
 
-<img width="20" height="20" alt="image" src="https://github.com/user-attachments/assets/b0bfb851-36ea-4856-928b-e62a38d89da9" /> <a href = "https://www.linkedin.com/in/samuelchen132/">LinkedIn</a>
+<img width="20" height="20" align="center" alt="image" src="https://github.com/user-attachments/assets/b0bfb851-36ea-4856-928b-e62a38d89da9" /> <a href = "https://www.linkedin.com/in/samuelchen132/">LinkedIn</a>
 
 <!--
 **SC1432/SC1432** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
